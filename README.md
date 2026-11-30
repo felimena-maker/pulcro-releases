@@ -34,9 +34,12 @@ En la página que se abre, descarga:
 
 Sin root y de 2 MB, con la misma interfaz de panel y menú lateral:
 
-- **Revisión del teléfono** con nota de 0 a 100 y lo que llevas limpiado.
+- **Panel del teléfono** con nota de 0 a 100: basura, almacenamiento, WhatsApp, fotos similares, apps y seguridad de un vistazo, y lo que llevas limpiado.
 - **Limpieza:** instaladores ya usados, miniaturas, temporales, estados de WhatsApp, restos de apps desinstaladas y descargas a medias, con papelera de 7 días. Muestra también las apps con más caché.
-- **Analizador de almacenamiento:** qué ocupa cada tipo de archivo, duplicados exactos (conserva el original), archivos grandes, fotos, vídeos, audios y documentos de WhatsApp y Telegram por antigüedad, y capturas de pantalla antiguas.
+- **Fotos similares:** encuentra ráfagas, memes reenviados y capturas casi iguales con huella perceptiva (sin IA ni internet) y sugiere conservar la de mejor resolución.
+- **Gestor de WhatsApp:** reenviados y repetidos, notas de voz antiguas, GIF y archivos grandes, con vista previa y selección una a una. Nada viene marcado.
+- **Modo seguro:** protege carpetas o apps para que nunca aparezcan marcadas.
+- **Analizador de almacenamiento:** qué ocupa cada tipo de archivo, duplicados exactos (conserva el original), archivos grandes, multimedia de chats y capturas de pantalla antiguas.
 - **Limpieza en un toque** desde los ajustes rápidos o el icono, y un aviso semanal opcional cuando hay más de 200 MB que limpiar.
 - **Apps sin usar** y **auditoría de seguridad:** apps que controlan la pantalla, administran el teléfono o leen notificaciones, parche de seguridad y depuración USB.
 
